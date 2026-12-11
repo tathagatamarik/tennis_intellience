@@ -1,0 +1,19 @@
+opponent_id,name,hand,backhand,style,rating,provenance
+OPP-M001-P01,Opponent P01,L,one-handed,big_server,1373.0,simulated
+OPP-M002-P01,Opponent P01,R,one-handed,counterpuncher,1407.0,simulated
+OPP-M003-P01,Opponent P01,R,two-handed,big_server,1573.0,simulated
+OPP-M004-P01,Opponent P01,L,two-handed,big_server,1487.0,simulated
+OPP-M005-P01,Opponent P01,L,one-handed,big_server,1394.0,simulated
+OPP-M006-P01,Opponent P01,R,one-handed,aggressive_baseliner,1470.0,simulated
+OPP-M001-P03,Opponent P03,R,two-handed,all_court,1475.0,simulated
+OPP-M002-P03,Opponent P03,R,one-handed,big_server,1523.0,simulated
+OPP-M003-P03,Opponent P03,L,two-handed,all_court,1528.0,simulated
+OPP-M004-P03,Opponent P03,R,two-handed,all_court,1498.0,simulated
+OPP-M005-P03,Opponent P03,L,two-handed,counterpuncher,1540.0,simulated
+OPP-M006-P03,Opponent P03,R,two-handed,counterpuncher,1383.0,simulated
+OPP-M001-P05,Opponent P05,R,one-handed,all_court,1403.0,simulated
+OPP-M002-P05,Opponent P05,R,one-handed,counterpuncher,1578.0,simulated
+OPP-M003-P05,Opponent P05,R,two-handed,big_server,1483.0,simulated
+OPP-M004-P05,Opponent P05,L,two-handed,counterpuncher,1587.0,simulated
+OPP-M005-P05,Opponent P05,R,two-handed,big_server,1447.0,simulated
+OPP-M006-P05,Opponent P05,R,one-handed,big_server,1504.0,simulated

@@ -1,0 +1,66 @@
+# Scorecards, monitoring and recommendation rules. Every number here is illustrative, not clinically derived.
+
+scorecards:
+  # Each dimension: features with a reference band [good, poor]; score 100 at good, 0 at poor (linear, clipped).
+  serve_consistency:
+    label: Serve consistency
+    features:
+      serve_racket_cv: {good: 0.035, poor: 0.11}
+      serve_knee_drive_cv: {good: 0.07, poor: 0.22}
+  kinetic_chain:
+    label: Kinetic-chain sequencing
+    features:
+      serve_lag_cv: {good: 0.10, poor: 0.32}
+      serve_lag_offset_ms: {good: 8, poor: 40}
+  forehand_quality:
+    label: Forehand quality
+    features:
+      fh_sweet_spot: {good: 0.86, poor: 0.62}
+      fh_shock_cv: {good: 0.10, poor: 0.30}
+  backhand_quality:
+    label: Backhand quality
+    features:
+      bh_sweet_spot: {good: 0.86, poor: 0.62}
+      bh_shock_cv: {good: 0.10, poor: 0.30}
+  swing_rhythm:
+    label: Swing rhythm
+    features:
+      groundstroke_swing_cv: {good: 0.07, poor: 0.22}
+  ideal_serve_lag_ms: 85
+  label_text: "Simulated indicator, not a clinically validated measurement."
+
+monitoring:
+  baseline_days: 28          # prior window (days -34 .. -7)
+  acute_days: 7
+  sd_floor_cv: 0.12          # default baseline SD floor (fraction of the baseline mean); variables may override
+  attention_z: 1.5
+  review_z: 2.0
+  review_min_variables: 2
+  trend_sessions: 5
+  trend_min_sd: 1.0
+  variables:
+    serves_7d:          {label: Serve count (7-day), source: load, column: serves, direction: up, sd_floor_cv: 0.22}
+    strokes_7d:         {label: Total strokes (7-day), source: load, column: strokes, direction: up, sd_floor_cv: 0.22}
+    srpe_7d:            {label: Session-RPE load (7-day), source: load, column: srpe_load, direction: up, sd_floor_cv: 0.22}
+    hi_moves_7d:        {label: High-intensity movements (7-day), source: load, column: high_intensity_moves, direction: both, sd_floor_cv: 0.22}
+    peak_speed_7d:      {label: Peak court-movement speed (7-day), source: load_max, column: max_speed_ms, direction: down, sd_floor_cv: 0.035}
+    serve_speed:        {label: Serve racket-speed proxy, source: strokes, column: serve_racket_mean, direction: down, sd_floor_cv: 0.015}
+    serve_lag_cv:       {label: Serve sequencing variability, source: strokes, column: serve_lag_cv, direction: up}
+    impact_shock_cv:    {label: Groundstroke impact variability, source: strokes, column: groundstroke_shock_cv, direction: up}
+    shoulder_side_diff: {label: Shoulder dominant-side thermal difference, source: thermal, column: shoulder, direction: up}
+
+recommendations:
+  serve_volume_z: 2.0
+  serve_mechanics_lag_z: 1.5
+  serve_mechanics_speed_z: -1.0
+  kinetic_chain_score_max: 60
+  thermal_z: 1.5
+  backhand_ratio_long_vs_short: 1.8
+  backhand_ratio_vs_baseline: 1.5
+  backhand_min_long_bh: 25
+  late_first_serve_drop_pp: 10   # supporting signal
+  late_ue_rate_increase: 0.4     # supporting signal
+  late_speed_drop: 0.045          # required signal
+  late_min_supporting: 1
+  movement_z: -1.5          # peak_speed_7d z at or below this
+  improvement_points: 8

@@ -1,0 +1,19 @@
+session_id,player_id,opponent_id,surface,score,won,sets_won,sets_lost,games_won,games_lost,n_points,duration_min,provenance
+M001,P01,OPP-M001-P01,hard,6-4 6-2,True,2,0,12,6,111,72.5,simulated
+M002,P01,OPP-M002-P01,clay,3-6 6-3 6-3,True,2,1,15,12,188,117.9,simulated
+M003,P01,OPP-M003-P01,hard,6-7(2) 6-7(5),False,0,2,12,14,153,96.5,simulated
+M004,P01,OPP-M004-P01,indoor hard,6-1 6-1,True,2,0,12,2,100,61.7,simulated
+M005,P01,OPP-M005-P01,clay,6-3 7-6(4),True,2,0,13,9,143,88.3,simulated
+M006,P01,OPP-M006-P01,hard,6-3 3-6 6-4,True,2,1,15,13,213,129.2,simulated
+M001,P03,OPP-M001-P03,hard,2-6 3-6,False,0,2,5,12,110,69.9,simulated
+M002,P03,OPP-M002-P03,clay,7-6(3) 6-3,True,2,0,13,9,136,84.9,simulated
+M003,P03,OPP-M003-P03,hard,2-6 3-6,False,0,2,5,12,119,74.5,simulated
+M004,P03,OPP-M004-P03,indoor hard,4-6 0-6,False,0,2,4,12,98,62.3,simulated
+M005,P03,OPP-M005-P03,clay,1-6 7-5 4-6,False,1,2,12,17,177,113.2,simulated
+M006,P03,OPP-M006-P03,hard,7-5 6-7(3) 2-6,False,1,2,15,18,227,143.8,simulated
+M001,P05,OPP-M001-P05,hard,2-6 4-6,False,0,2,6,12,113,72.9,simulated
+M002,P05,OPP-M002-P05,clay,3-6 1-6,False,0,2,4,12,103,66.7,simulated
+M003,P05,OPP-M003-P05,hard,6-4 4-6 6-3,True,2,1,16,13,172,110.5,simulated
+M004,P05,OPP-M004-P05,indoor hard,4-6 6-3 2-6,False,1,2,12,15,172,109.7,simulated
+M005,P05,OPP-M005-P05,clay,7-6(6) 5-7 4-6,False,1,2,16,19,226,140.1,simulated
+M006,P05,OPP-M006-P05,hard,6-2 7-6(5),True,2,0,13,8,155,95.0,simulated

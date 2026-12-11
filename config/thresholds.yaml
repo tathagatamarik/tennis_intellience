@@ -1,0 +1,37 @@
+# Performance thresholds. Edited in the UI (Data & Simulation Control) as session overrides.
+
+movement:
+  # High-intensity movement: a run of tracking samples above the speed floor OR above the acceleration floor
+  hi_speed_ms: 4.0          # fast court movement (about 14.4 km/h)
+  hi_accel_ms2: 3.0         # explosive first step / braking
+  min_duration_s: 0.3
+  merge_gap_s: 0.4
+  # Speed zones for court movement (m/s)
+  zones:
+    - {name: walk, max: 1.5}
+    - {name: shuffle, max: 3.0}
+    - {name: run, max: 4.0}
+    - {name: fast, max: 5.0}
+    - {name: sprint, max: 99}
+
+rally:
+  short_max: 4             # rally length (shots incl. serve) for "short" points
+  medium_max: 8            # 5-8 = medium, 9+ = long
+
+serve:
+  predictable_share: 0.55  # one target used on more than this share of first serves on a side
+  min_serves_per_side: 12
+
+tactical:
+  min_shots_direction: 20
+  long_rally_min: 5         # rally length treated as "extended" for the backhand rule
+
+validation:
+  x_min: -6.0
+  x_max: 17.0
+  y_min: -8.0
+  y_max: 31.8
+  max_speed_ms: 8.0
+  max_abs_accel_ms2: 12.0   # hard braking in tennis can approach 10 m/s^2
+  max_serve_kmh: 250
+  max_interp_gap_s: 0.5

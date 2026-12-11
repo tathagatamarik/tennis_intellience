@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "scenario": "baseline",
+  "format": "best_of_3",
+  "targets": "",
+  "match_session_id": "M006",
+  "reference_date": "2026-11-28",
+  "history_days": 42,
+  "tracking_hz": 10,
+  "imu_rate_hz": 200,
+  "sample_note": "Trimmed sample: players P01, P03, P05; tracking for P01 only; one IMU window per stroke type per player; floats rounded to 3 decimals."
+}
