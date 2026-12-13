@@ -15,6 +15,8 @@ A Streamlit application that shows how a tennis academy or a player's team could
 - **Recommendations** – seven traceable rules (serve volume, serve mechanics, shoulder thermal observation, backhand in extended rallies, late-match decline, movement decline, technique improvement).
 - **Reports** – player and squad reports (PDF + CSV) with separate *Observed*, *Algorithmic* and *Interpretation* sections.
 - **Data & Simulation Control** – scenario, seed, match format, target players, thresholds, validation, dataset browser, export, run history.
+- **Video Biomechanics Lab** – upload a phone clip (serve and forehand / backhand) or run a simulated demo; 2D pose, joint angles, key frames, metrics against coaching reference bands, cues and drills. Needs no sensors; the Android app opens this page (docs/MOBILE_APK_OPTIONS.md).
+- **Sensor Hub** – one slot per prototype sensor with a placeholder connection (real wire format and parser on synthetic packets) and a device mode; shows raw records and the app tables they map to (docs/SENSOR_INTEGRATION_FLOW.md).
 
 Methods: [docs/METHODOLOGY.md](docs/METHODOLOGY.md). Design: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Choices: [docs/DECISIONS.md](docs/DECISIONS.md). Path to real devices: [docs/HARDWARE_INTEGRATION.md](docs/HARDWARE_INTEGRATION.md).
 
