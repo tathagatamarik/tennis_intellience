@@ -36,7 +36,7 @@ class SimulationSettings:
 
 @dataclass(frozen=True)
 class CVSettings:
-    max_video_seconds: int = 60
+    max_video_seconds: int = 300
     resize_long_side: int = 960
     frame_stride: int = 2
     max_processed_frames: int = 600

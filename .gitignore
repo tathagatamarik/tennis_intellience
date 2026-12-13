@@ -272,3 +272,6 @@ local.properties
 *.aab
 *.keystore
 *.jks
+
+# Match projects (detections from videos)
+tennis_matches/

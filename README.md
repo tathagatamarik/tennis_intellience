@@ -16,6 +16,7 @@ A Streamlit application that shows how a tennis academy or a player's team could
 - **Reports** – player and squad reports (PDF + CSV) with separate *Observed*, *Algorithmic* and *Interpretation* sections.
 - **Data & Simulation Control** – scenario, seed, match format, target players, thresholds, validation, dataset browser, export, run history.
 - **Video Biomechanics Lab** – upload a phone clip (serve and forehand / backhand) or run a simulated demo; 2D pose, joint angles, key frames, metrics against coaching reference bands, cues and drills. Needs no sensors; the Android app opens this page (docs/MOBILE_APK_OPTIONS.md). Sources: simulated demo, video upload, or a few seconds captured from an RTSP / HTTP camera stream.
+- **Match Video Lab** – a whole singles match (or sets / 15-minute parts) from one fixed camera behind a baseline: court and net calibration, ball and player tracking, bounces, serves, rallies, shot depth and direction, ball speed, movement heat maps, a point list with coach corrections and clips, and plain-language coaching points. Long videos run in the background and resume if stopped (docs/MATCH_VIDEO.md).
 - **Sensor Hub** – one slot per prototype sensor with a placeholder connection (real wire format and parser on synthetic packets) and a device mode; shows raw records and the app tables they map to (docs/SENSOR_INTEGRATION_FLOW.md).
 
 Methods: [docs/METHODOLOGY.md](docs/METHODOLOGY.md). Design: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Choices: [docs/DECISIONS.md](docs/DECISIONS.md). Path to real devices: [docs/HARDWARE_INTEGRATION.md](docs/HARDWARE_INTEGRATION.md).
@@ -93,6 +94,7 @@ Preparation: on **Data & Simulation Control**, choose scenario `combined_demo`, 
 - **Simulation realism.** The match model is a point-by-point probabilistic model with coupled shot placement and movement, not a ball-physics engine. Statistics are plausible for competitive junior / lower-tier professional tennis, not calibrated to a tour or device.
 - **Training sessions** are summarised (stroke counts, features, load) without court tracking; court tracking is stored for the selected match day only.
 - **Generic YOLO.** COCO weights miss the ball most of the time; players are occluded by the net and can be confused with ball kids or the umpire; near / far roles switch at change of ends (relabel in the table).
+- **Match Video Lab.** Accuracy is measured on a synthetic match only: bounces are found 60-74% of the time and placed within about 20 cm, but the automatic point winner is right on 47-89% of points, so check it in the point list. Whole matches on a laptop CPU take several hours. Real footage has not been tested yet.
 - **Homography.** Needs at least 4 accurate correspondences on a static camera; pans and zooms need per-frame calibration, which is not implemented.
 - **Workload ratio caveats.** The acute:chronic ratio is shown only as a descriptor; its predictive value is debated.
 - **No clinical validation.** Scores, flags and thresholds are illustrative and must be re-derived from validation studies (see HARDWARE_INTEGRATION.md).
